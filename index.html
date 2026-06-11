@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Site Gráfico — Efeitos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">Thiago Campra</div>
+    <ul class="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#features">Linguagens</a></li>
+      <li><a href="#gallery">Eu</a></li>
+      <li><a href="#contact">Demonstração</a></li>
+    </ul>
+  </nav>
+
+  <header id="home" class="hero">
+    <canvas id="particles"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="neon">Thiago Campra</h1>
+      <p class="sub">Desenvolvedor Frontend, Backend e Full Stack</p>
+      <a class="btn" href="#features">Ver Linguagens</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="features" class="section">
+      <h2 class="section-title reveal">Linguagens</h2>
+      <div class="features-grid">
+        <article class="card glass reveal" data-speed="0.2">
+          <h3>JavaScript</h3>
+          <p>Desenvolvedor Junior em JS.</p>
+        </article>
+        <article class="card glass reveal" data-speed="0.4">
+          <h3>HTML</h3>
+          <p>Conhecimento Médio em HTML.</p>
+        </article>
+        <article class="card glass reveal" data-speed="0.6">
+          <h3>CSS</h3>
+          <p>Conhecimento Médio em CSS.</p>
+        </article>
+        <article class="card glass reveal" data-speed="0.8">
+          <h3>Vibe Code</h3>
+          <p>Aprendendo a VibeCodar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="parallax section">
+      <div class="parallax-inner reveal" data-speed="0.3">
+        <h2>Thiago Henrique Campra</h2>
+        <p>Estudante em Técnico em Informática no Instituto Federal do Paraná.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2 class="section-title reveal">Demonstração 3d</h2>
+      <div class="gallery">
+        <div class="tile reveal">T</div>
+        <div class="tile reveal">H</div>
+        <div class="tile reveal">I</div>
+        <div class="tile reveal">A</div>
+        <div class="tile reveal">G</div>
+        <div class="tile reveal">O</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title reveal">Contato</h2>
+      <form class="contact-form glass reveal">
+        <input placeholder="Seu nome" />
+        <input placeholder="Seu email" />
+        <textarea placeholder="Mensagem"></textarea>
+        <button class="btn" type="button">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>2026 — Thiago Henrique Campra</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
